@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>同行的风景 | Travel Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="回到首页">Trip</a>
+      <nav>
+        <a href="#story">旅程</a>
+        <a href="#moments">瞬间</a>
+        <a href="#gallery">相册</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="旅行主题首屏">
+        <img src="401687707468_.pic_hd.jpg" alt="绿意河道中的小船" />
+        <div class="hero-copy">
+          <p class="eyebrow">A journey with friends</p>
+          <h1>把夏天装进口袋。</h1>
+          <p>山林、古镇、灯火和并肩走过的路，组成一次不会褪色的旅行。</p>
+        </div>
+      </section>
+
+      <section class="intro" id="story">
+        <p>这不是一份普通相册。</p>
+        <h2>每一张照片，都是一次重新出发。</h2>
+      </section>
+
+      <section class="feature feature-light">
+        <div class="feature-copy">
+          <p class="eyebrow">Morning</p>
+          <h2>走进绿色深处。</h2>
+          <p>树影、溪水和山间木亭，让时间慢下来。照片经过响应式裁切，在不同屏幕上都保持干净的视觉中心。</p>
+        </div>
+        <img src="351687707389_.pic_hd.jpg" alt="山林中的木亭和栈道" />
+      </section>
+
+      <section class="feature feature-dark">
+        <img src="491687707675_.pic.jpg" alt="夜晚灯火通明的洪崖洞建筑群" />
+        <div class="feature-copy">
+          <p class="eyebrow">Night</p>
+          <h2>城市亮起来的时候。</h2>
+          <p>夜色里的屋檐和灯带像流动的光，把旅途推向热闹、鲜明的一面。</p>
+        </div>
+      </section>
+
+      <section class="duo" id="moments" aria-label="旅行瞬间">
+        <article>
+          <img src="291687707235_.pic_hd.jpg" alt="园林水面与亭台" />
+          <div>
+            <p class="eyebrow">Garden</p>
+            <h3>风从水面经过。</h3>
+          </div>
+        </article>
+        <article>
+          <img src="241687707166_.pic_hd.jpg" alt="朋友们在寺院前合影" />
+          <div>
+            <p class="eyebrow">Friends</p>
+            <h3>同行的人，是风景的一部分。</h3>
+          </div>
+        </article>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-head">
+          <p class="eyebrow">Gallery</p>
+          <h2>旅途精选。</h2>
+        </div>
+        <div class="story-list" id="storyList" aria-label="旅行图文故事"></div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="照片预览">
+      <button class="close" id="closeLightbox" type="button" aria-label="关闭照片预览">×</button>
+      <button class="arrow prev" id="prevPhoto" type="button" aria-label="上一张照片">‹</button>
+      <figure>
+        <img id="lightboxImage" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button class="arrow next" id="nextPhoto" type="button" aria-label="下一张照片">›</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
